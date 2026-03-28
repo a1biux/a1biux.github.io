@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>a1biux — Alba Rosa Sánchez</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <span class="nav-logo">a1biux</span>
+    <ul class="nav-links">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#habilidades">Skills</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="hero">
+    <div class="hero-image">
+      <img src="https://avatars.githubusercontent.com/u/a1biux?v=4" alt="Alba Rosa Sánchez" onerror="this.src='https://ui-avatars.com/api/?name=Alba+Rosa&size=600&background=0f3460&color=e94560&bold=true&font-size=0.4'" />
+    </div>
+    <div class="hero-content">
+      <p class="hero-label">TECHNICAL LEADER · JAVA BACKEND</p>
+      <h1 class="hero-name">Alba Rosa<br>Sánchez</h1>
+      <p class="hero-role">Arquitectura de Microservicios<br>& Control de Riesgos</p>
+      <div class="hero-cta">
+        <span class="hero-tag">PORTAFOLIO</span>
+        <a href="#sobre-mi" class="hero-arrow" aria-label="Ver portafolio">↓</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- SOBRE MÍ -->
+  <section class="section" id="sobre-mi">
+    <div class="container split">
+      <div class="split-label">
+        <span class="section-num">01</span>
+        <h2>Sobre mí</h2>
+      </div>
+      <div class="split-body">
+        <p class="lead">Technical Leader con más de 8 años de experiencia en desarrollo backend con Java, diseño de microservicios y construcción de APIs REST de alto rendimiento.</p>
+        <p>Especializada en sistemas de <strong>Control de Riesgos</strong> para el sector financiero, con foco en arquitecturas escalables, resiliencia y buenas prácticas de ingeniería. Apasionada por liderar equipos técnicos, definir estándares y entregar soluciones que impactan el negocio.</p>
+        <div class="about-links">
+          <a href="https://www.linkedin.com/in/alba-rosa/" target="_blank" rel="noopener" class="pill-link">LinkedIn ↗</a>
+          <a href="https://github.com/a1biux" target="_blank" rel="noopener" class="pill-link">GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section class="section alt" id="habilidades">
+    <div class="container split">
+      <div class="split-label">
+        <span class="section-num">02</span>
+        <h2>Skills</h2>
+      </div>
+      <div class="split-body">
+        <div class="skill-group">
+          <h3>Backend & Arquitectura</h3>
+          <ul class="skills">
+            <li>Java 17+</li>
+            <li>Spring Boot</li>
+            <li>Spring Cloud</li>
+            <li>Microservicios</li>
+            <li>APIs REST</li>
+            <li>Kafka</li>
+            <li>gRPC</li>
+            <li>Hexagonal Architecture</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Datos & Infraestructura</h3>
+          <ul class="skills">
+            <li>PostgreSQL</li>
+            <li>Oracle DB</li>
+            <li>Redis</li>
+            <li>Docker</li>
+            <li>Kubernetes</li>
+            <li>AWS</li>
+            <li>CI/CD</li>
+            <li>Terraform</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Liderazgo & Proceso</h3>
+          <ul class="skills">
+            <li>Technical Leadership</li>
+            <li>Code Review</li>
+            <li>Scrum / Kanban</li>
+            <li>Control de Riesgos</li>
+            <li>Gestión de Incidentes</li>
+            <li>Mentoring</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="section" id="proyectos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2>Proyectos</h2>
+      </div>
+      <div class="cards">
+
+        <div class="card">
+          <span class="card-tag">Fintech · Riesgos</span>
+          <h3>Motor de Evaluación de Riesgo Crediticio</h3>
+          <p>Microservicio en Java + Spring Boot para evaluación en tiempo real de riesgo crediticio. Integración con bureaus externos vía APIs REST, reglas de negocio configurables y trazabilidad completa de decisiones.</p>
+          <ul class="card-tech">
+            <li>Java 17</li><li>Spring Boot</li><li>Kafka</li><li>PostgreSQL</li><li>Docker</li>
+          </ul>
+          <a href="https://github.com/a1biux" target="_blank" rel="noopener">Ver en GitHub ↗</a>
+        </div>
+
+        <div class="card">
+          <span class="card-tag">Arquitectura · API</span>
+          <h3>API Gateway con Rate Limiting y Auth</h3>
+          <p>Gateway centralizado para ecosistema de microservicios con autenticación JWT, rate limiting por cliente, circuit breaker y observabilidad con métricas Prometheus/Grafana.</p>
+          <ul class="card-tech">
+            <li>Spring Cloud Gateway</li><li>Redis</li><li>JWT</li><li>Prometheus</li>
+          </ul>
+          <a href="https://github.com/a1biux" target="_blank" rel="noopener">Ver en GitHub ↗</a>
+        </div>
+
+        <div class="card">
+          <span class="card-tag">Backend · Práctica</span>
+          <h3>rex — Kata & Practice Repo</h3>
+          <p>Repositorio de práctica continua con implementaciones de estructuras de datos, algoritmos y patrones de diseño en Java. Refleja el compromiso con el aprendizaje constante.</p>
+          <ul class="card-tech">
+            <li>Java</li><li>Algoritmos</li><li>Design Patterns</li>
+          </ul>
+          <a href="https://github.com/a1biux/rex" target="_blank" rel="noopener">Ver en GitHub ↗</a>
+        </div>
+
+        <div class="card">
+          <span class="card-tag">Compliance · Riesgos</span>
+          <h3>Plataforma de Monitoreo de Transacciones</h3>
+          <p>Sistema de detección de transacciones sospechosas para cumplimiento regulatorio. Procesamiento de eventos en streaming, alertas configurables y reportes automáticos para auditoría.</p>
+          <ul class="card-tech">
+            <li>Java</li><li>Kafka Streams</li><li>Spring Batch</li><li>Oracle DB</li>
+          </ul>
+          <a href="https://github.com/a1biux" target="_blank" rel="noopener">Ver en GitHub ↗</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA -->
+  <section class="section alt" id="experiencia">
+    <div class="container split">
+      <div class="split-label">
+        <span class="section-num">04</span>
+        <h2>Experiencia</h2>
+      </div>
+      <div class="split-body">
+        <div class="timeline">
+
+          <div class="job">
+            <span class="date">2022 – Presente</span>
+            <h3>Technical Leader</h3>
+            <p class="company">[Empresa Financiera / Fintech]</p>
+            <p>Liderazgo técnico de equipo de 8 ingenieros backend. Diseño de arquitectura de microservicios para plataforma de control de riesgos. Definición de estándares de código, revisión de PRs y mentoring. Reducción del tiempo de respuesta de APIs críticas en un 40%.</p>
+          </div>
+
+          <div class="job">
+            <span class="date">2020 – 2022</span>
+            <h3>Java Backend Senior</h3>
+            <p class="company">[Empresa de Servicios Financieros]</p>
+            <p>Desarrollo de APIs REST para módulos de evaluación crediticia y gestión de riesgos. Migración de monolito a microservicios con Spring Cloud. Implementación de pipelines CI/CD con Jenkins y Docker.</p>
+          </div>
+
+          <div class="job">
+            <span class="date">2018 – 2020</span>
+            <h3>Java Backend Developer</h3>
+            <p class="company">[Empresa de Tecnología]</p>
+            <p>Construcción de servicios REST con Spring Boot para integración con sistemas bancarios. Optimización de consultas SQL en Oracle DB. Participación en diseño de soluciones con arquitectura hexagonal.</p>
+          </div>
+
+          <div class="job">
+            <span class="date">2016 – 2018</span>
+            <h3>Desarrolladora Junior</h3>
+            <p class="company">[Empresa de Software]</p>
+            <p>Desarrollo de módulos backend en Java EE. Mantenimiento y evolución de APIs SOAP/REST. Primeros pasos en metodologías ágiles y trabajo en equipo multidisciplinario.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="section" id="blog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <h2>Blog</h2>
+      </div>
+      <div class="blog-grid">
+
+        <article class="blog-card">
+          <div class="blog-meta">
+            <span class="blog-tag">Arquitectura</span>
+            <span class="blog-date">Marzo 2026</span>
+          </div>
+          <h3>Diseñando microservicios resilientes: lecciones desde producción</h3>
+          <p>Patrones que aprendí a las malas: circuit breaker, bulkhead y retry en sistemas financieros donde el downtime no es una opción.</p>
+          <a href="#" class="blog-link">Leer artículo ↗</a>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-meta">
+            <span class="blog-tag">Java</span>
+            <span class="blog-date">Febrero 2026</span>
+          </div>
+          <h3>Virtual Threads en Java 21: ¿realmente cambia el juego para APIs REST?</h3>
+          <p>Benchmarks reales comparando el modelo tradicional de hilos con Project Loom en un servicio de alta concurrencia.</p>
+          <a href="#" class="blog-link">Leer artículo ↗</a>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-meta">
+            <span class="blog-tag">Liderazgo</span>
+            <span class="blog-date">Enero 2026</span>
+          </div>
+          <h3>De Senior a Tech Lead: lo que nadie te cuenta sobre el cambio</h3>
+          <p>El salto no es solo técnico. Reflexiones sobre gestión de equipos, toma de decisiones y cómo mantener el foco en lo que importa.</p>
+          <a href="#" class="blog-link">Leer artículo ↗</a>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-meta">
+            <span class="blog-tag">Control de Riesgos</span>
+            <span class="blog-date">Diciembre 2025</span>
+          </div>
+          <h3>Event Sourcing para auditoría en sistemas de riesgo financiero</h3>
+          <p>Cómo implementar un log inmutable de eventos con Kafka y Spring Boot para cumplir requisitos regulatorios sin sacrificar rendimiento.</p>
+          <a href="#" class="blog-link">Leer artículo ↗</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section alt" id="contacto">
+    <div class="container center">
+      <span class="section-num">06</span>
+      <h2>¿Hablamos?</h2>
+      <p>Abierta a nuevos retos, colaboraciones y proyectos donde la tecnología marque la diferencia.</p>
+      <div class="contact-links">
+        <a class="btn" href="mailto:alba.rosa.sa@gmail.com">Enviar mensaje</a>
+        <a class="btn outline" href="https://www.linkedin.com/in/alba-rosa/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn outline" href="https://github.com/a1biux" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Alba Rosa Sánchez · <span>a1biux</span></p>
+  </footer>
+
+</body>
+</html>
